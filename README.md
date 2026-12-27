@@ -1,6 +1,11 @@
 .tmux
 =====
 
+> [!IMPORTANT]
+> This repository is archived. This configuration was migrated to
+> [Tsugami/dotfiles](https://github.com/Tsugami/dotfiles/tree/main/.config/tmux)
+> and is maintained there.
+
 Self-contained, pretty and versatile `.tmux.conf` configuration file.
 
 ![Screenshot](https://cloud.githubusercontent.com/assets/553208/19740585/85596a5a-9bbf-11e6-8aa1-7c8d9829c008.gif)
